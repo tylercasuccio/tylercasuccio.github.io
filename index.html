@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tyler Casuccio | Producer • Visionary • Creator</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;900&family=Inter:wght@300;400;700&display=swap');
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body {
+    background:#050505;
+    color:white;
+    font-family:Inter, sans-serif;
+    overflow-x:hidden;
+}
+
+/* futuristic grid */
+
+body::before {
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.03) 1px, transparent 1px);
+    background-size:50px 50px;
+    z-index:-2;
+}
+
+
+.glow {
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:#ff3c00;
+    filter:blur(180px);
+    opacity:.35;
+    top:100px;
+    left:-150px;
+    z-index:-1;
+}
+
+
+nav {
+    display:flex;
+    justify-content:space-between;
+    padding:30px 8%;
+    position:fixed;
+    width:100%;
+    backdrop-filter:blur(20px);
+    background:rgba(0,0,0,.35);
+    z-index:10;
+}
+
+.logo {
+    font-family:Orbitron;
+    font-weight:900;
+    letter-spacing:3px;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    opacity:.7;
+}
+
+nav a:hover {
+    opacity:1;
+}
+
+
+/* HERO */
+
+.hero {
+
+    height:100vh;
+    display:flex;
+    align-items:center;
+    padding:0 10%;
+}
+
+
+.hero h1 {
+
+    font-family:Orbitron;
+    font-size:clamp(50px,8vw,110px);
+    line-height:.9;
+
+}
+
+
+.hero span {
+    color:#ff4b00;
+}
+
+
+.hero p {
+    margin-top:30px;
+    max-width:600px;
+    font-size:20px;
+    color:#bbb;
+}
+
+
+.button {
+
+display:inline-block;
+margin-top:40px;
+padding:18px 40px;
+border-radius:50px;
+background:white;
+color:black;
+font-weight:bold;
+text-decoration:none;
+transition:.3s;
+
+}
+
+.button:hover {
+transform:scale(1.1);
+}
+
+
+/* SECTIONS */
+
+section {
+
+padding:120px 10%;
+
+}
+
+
+.title {
+
+font-family:Orbitron;
+font-size:50px;
+margin-bottom:50px;
+
+}
+
+
+
+.cards {
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+
+}
+
+
+
+.card {
+
+background:
+linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.03));
+
+border:1px solid rgba(255,255,255,.15);
+
+padding:35px;
+
+border-radius:25px;
+
+backdrop-filter:blur(20px);
+
+transition:.4s;
+
+}
+
+
+.card:hover {
+
+transform:translateY(-15px);
+
+border-color:#ff4b00;
+
+}
+
+
+
+.card h3 {
+
+font-family:Orbitron;
+margin-bottom:15px;
+
+}
+
+
+
+/* timeline */
+
+
+.timeline {
+
+border-left:2px solid #ff4b00;
+padding-left:40px;
+
+}
+
+
+.timeline div {
+
+margin-bottom:50px;
+
+}
+
+
+
+.timeline h3 {
+
+color:#ff4b00;
+
+}
+
+
+
+/* music */
+
+.album {
+
+background:
+linear-gradient(135deg,#ff4b00,#111);
+
+padding:60px;
+
+border-radius:40px;
+
+text-align:center;
+
+}
+
+
+
+.album h2 {
+
+font-family:Orbitron;
+font-size:60px;
+
+}
+
+
+
+/* FOOTER */
+
+footer {
+
+padding:50px;
+text-align:center;
+color:#777;
+
+}
+
+
+/* animated particles */
+
+.particle {
+
+position:absolute;
+width:5px;
+height:5px;
+background:white;
+border-radius:50%;
+animation:float 10s infinite;
+
+}
+
+
+@keyframes float {
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+50%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-20vh);
+opacity:0;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="glow"></div>
+
+
+<nav>
+
+<div class="logo">
+TYLER.C
+</div>
+
+<div>
+<a href="#about">About</a>
+<a href="#music">Music</a>
+<a href="#vision">Vision</a>
+</div>
+
+</nav>
+
+
+
+<div class="particle" style="left:20%;animation-delay:1s"></div>
+<div class="particle" style="left:70%;animation-delay:4s"></div>
+<div class="particle" style="left:50%;animation-delay:7s"></div>
+
+
+
+<section class="hero">
+
+<div>
+
+<h1>
+THE FUTURE<br>
+OF <span>SOUND</span>
+</h1>
+
+
+<p>
+Tyler Casuccio is a Buffalo-born producer, entrepreneur, and creative architect building the next generation of hip hop culture.
+</p>
+
+
+<a class="button" href="#music">
+ENTER THE WORLD
+</a>
+
+
+</div>
+
+</section>
+
+
+
+
+<section id="about">
+
+<h2 class="title">
+IDENTITY
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>Producer</h3>
+
+<p>
+Creating cinematic hip hop worlds through drums, melodies, and atmosphere. Inspired by artists like Metro Boomin and Pierre Bourne while developing a unique underground sound.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Visionary</h3>
+
+<p>
+Building beyond music — combining technology, fashion, business, and creativity into a future empire.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Buffalo Origin</h3>
+
+<p>
+Raised in Western New York. Turning cold winters and underground culture into creative fuel.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section id="music">
+
+<div class="album">
+
+<h2>
+FIRE IN MY VEINS
+</h2>
+
+<p>
+
+A producer-driven project created with GUICE VÁLORE.
+
+Fire represents ambition.
+Snow represents Buffalo.
+The contrast creates the identity.
+
+</p>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section id="vision">
+
+
+<h2 class="title">
+THE ASCENSION
+</h2>
+
+
+<div class="timeline">
+
+
+<div>
+
+<h3>PHASE 01</h3>
+
+<p>
+Master the craft. Produce timeless records. Build a recognizable sound.
+</p>
+
+</div>
+
+
+
+<div>
+
+<h3>PHASE 02</h3>
+
+<p>
+Expand into fashion, technology, and entrepreneurship.
+</p>
+
+</div>
+
+
+
+
+<div>
+
+<h3>PHASE 03</h3>
+
+<p>
+Create a global creative empire.
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+BEYOND MUSIC
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>Chess Mind</h3>
+
+<p>
+Strategy, patience, and calculated decisions.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Athlete</h3>
+
+<p>
+Football, basketball, boxing, and constant self-improvement.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>Entrepreneur</h3>
+
+<p>
+Combining finance and creativity to build something legendary.
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<footer>
+
+© 2026 Tyler Casuccio  
+<br>
+Built for the future.
+
+</footer>
+
+
+
+
+<script>
+
+document.addEventListener("mousemove", e=>{
+
+document.querySelector(".glow").style.transform =
+`translate(${e.clientX/20}px,${e.clientY/20}px)`
+
+})
+
+
+</script>
+
+
+</body>
+</html>
